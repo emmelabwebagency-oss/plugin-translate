@@ -1,0 +1,202 @@
+/* =========================================================
+   WP AutoTranslate — Pannello Admin
+   ========================================================= */
+
+.wpat-admin-wrap h1 {
+    font-size: 1.8em;
+    margin-bottom: 4px;
+}
+
+.wpat-subtitle {
+    color: #666;
+    margin-bottom: 24px;
+    font-size: 0.95em;
+}
+
+/* Layout a due colonne */
+.wpat-grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 24px;
+    align-items: start;
+    max-width: 1100px;
+}
+
+@media (max-width: 900px) {
+    .wpat-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Card generica */
+.wpat-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 24px 28px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.wpat-card h2 {
+    margin-top: 0;
+    font-size: 1.1em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* Sidebar */
+.wpat-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Statistiche cache */
+.wpat-stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 0.9em;
+}
+
+.wpat-stat-row:last-of-type {
+    border-bottom: none;
+}
+
+.wpat-stat-label {
+    color: #555;
+}
+
+.wpat-stat-value {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.wpat-stat-value.wpat-path {
+    font-family: monospace;
+    font-size: 0.82em;
+    color: #666;
+    word-break: break-all;
+    text-align: right;
+    max-width: 180px;
+}
+
+/* Pulsante svuota cache */
+.wpat-flush-btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+}
+
+/* Card info */
+.wpat-info-card ol {
+    margin: 0 0 0 18px;
+    padding: 0;
+    font-size: 0.9em;
+    line-height: 1.7;
+    color: #444;
+}
+
+.wpat-info-card hr {
+    margin: 16px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+.wpat-info-card p {
+    font-size: 0.88em;
+    color: #555;
+    margin: 0;
+}
+
+/* Form table */
+.form-table th {
+    width: 220px;
+}
+
+/* Card sitemap */
+.wpat-status-ok {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #edfaed;
+    border: 1px solid #a3d9a3;
+    color: #1a6e1a;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.wpat-status-warn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff8e5;
+    border: 1px solid #f0c040;
+    color: #7a5c00;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+/* Card shortcode */
+.wpat-shortcodes-card .wpat-sc-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wpat-shortcodes-card .wpat-sc-code {
+    display: inline-block;
+    background: #f0f0f1;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 0.85em;
+    color: #1d2327;
+    cursor: default;
+    user-select: all;
+    flex: 1;
+}
+
+.wpat-shortcodes-card .wpat-sc-copy {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.wpat-shortcodes-card .wpat-sc-copy.copied {
+    background: #00a32a;
+    border-color: #00a32a;
+    color: #fff;
+}
+
+.wpat-shortcodes-card .wpat-sc-label {
+    margin: 0 0 6px 0;
+    font-size: 0.9em;
+}
+
+/* Risultato test API */
+#wpat-test-result {
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+#wpat-test-result.wpat-test-ok {
+    background: #edfaed;
+    border: 1px solid #a3d9a3;
+    color: #1a6e1a;
+}
+
+#wpat-test-result.wpat-test-error {
+    background: #fdf0f0;
+    border: 1px solid #e8a0a0;
+    color: #8b1a1a;
+}
